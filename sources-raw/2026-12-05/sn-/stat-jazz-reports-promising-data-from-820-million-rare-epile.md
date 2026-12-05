@@ -1,0 +1,14 @@
+---
+source: "STAT News"
+prefix: sn-
+title: "STAT+: Jazz reports promising data from $820 million rare epilepsy drug"
+url: "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/?utm_campaign=rss"
+published: 2026-12-04
+chars: 608
+truncated: false
+extraction: full
+---
+
+Jazz Pharmaceuticals said Friday that an experimental pill it purchased this year in an $820 million deal dramatically reduced seizures in 11 patients with a deadly, ultra-rare form of childhood epilepsy.
+KCNT1-related epilepsy, as the disease is known, causes debilitating and unrelenting seizures. Patients, mostly children, entered the study experiencing between six and 126 episodes per week.
+After starting treatment, the number of seizures patients experienced collectively fell 96.9%. Every patient saw at least a 50% reduction in seizure frequency and two patients saw their seizures vanish entirely.
