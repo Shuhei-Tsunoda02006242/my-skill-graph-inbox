@@ -1,0 +1,21 @@
+---
+source: "Quantum Computing Report"
+prefix: qcr-
+title: "Alice & Bob, Quandela, and Quobly Advance to Phase 2 of France’s PROQCIMA Sovereign Quantum Computing Programme"
+url: "https://quantumcomputingreport.com/alice-bob-quandela-and-quobly-advance-to-phase-2-of-frances-proqcima-sovereign-quantum-computing-programme/"
+published: 2026-12-12
+chars: 3838
+truncated: false
+extraction: full
+---
+
+Alice & Bob, Quandela, and Quobly have been selected as the three finalists advancing into Phase 2 of PROQCIMA, France’s 10-year national competition to build sovereign fault-tolerant quantum computers. Operated by the Direction générale de l’armement (DGA) and the Defense Innovation Agency (AID) within the French Ministry of Armed Forces and funded through the France 2030 investment plan (coordinated by the General Secretariat for Investment, SGPI), the programme has doubled Phase 2 financing and raised its 2032 industrialization target from 128 logical qubits to 1,024 logical qubits across two final prototypes to be selected after year eight.
+| France PROQCIMA Phase 2 Finalists: Qubit Modalities, Phase 1 Milestones & Phase 2 Objectives |  |  |  | 
+|---|---|---|---|
+| Selected Company | Hardware Modality | Completed Phase 1 Technical Milestones | Phase 2 Competition Scope | 
+| Alice & Bob (Paris & Boston) | Superconducting cat qubits | Assembled and operated three independent demonstrators (two 6-qubit chips and one 12-qubit chip) validating cat-qubit logical-qubit building blocks | Implement fault-tolerant quantum error correction directly on physical gates and execute initial algorithmic building blocks on logical qubits | 
+| Quandela (Massy, France) | Hybrid spin-photonic qubits | Demonstrated integrated QPU initialization, spin-photon and photon-photon entanglement, sub-50 ns real-time adaptive circuit reconfiguration, and a 50x spin coherence increase (from 20 ns to ~1 μs) | Scale spin-photonic source manufacturing, fabricate active photonic circuits, test logical error control, and hybridize with HPC centers | 
+| Quobly (Grenoble, France) | Silicon spin qubits (300mm FD-SOI) | Demonstrated real-time initialization, readout, single- and two-qubit gates, a non-Clifford gate, automated calibration, and reproducibility across three STMicroelectronics 300mm devices | Conduct scaled proof-of-concept demonstrations and define high-performance computing (HPC) infrastructure integration | 
+Designed as a technology-agnostic, milestone-driven competition, PROQCIMA evaluated candidate architectures between 2024 and 2026 through live technical assessments overseen by DGA experts and scientific reviewers convened by the French National Research Agency (ANR). Rather than committing early to a single physical qubit design, the French procurement framework uses staged down-selections to benchmark hardware maturity across distinct modalities—spanning superconducting bosonic cat qubits, semiconductor spin-photonic interconnects, and CMOS-compatible 300mm silicon spin qubits—before narrowing the field from three Phase 2 competitors to two industrial prototype teams after year eight.
+In Phase 2, all three finalists will transition from component-level validation to system-level logical error control, chip manufacturing scale-up, and classical high-performance computing (HPC) integration. These efforts build on substantial recent capital and industrial partnerships across France’s domestic quantum ecosystem, including Quobly’s €140 million Series A round and 300mm FD-SOI co-design partnership with STMicroelectronics in Crolles, Quandela’s spin-photonic QPU integration milestones, and Alice & Bob’s multi-chip cat-qubit hardware scaling toward fault-tolerant industrial deployment by 2032.
+Read Alice & Bob’s press release here (and LinkedIn update here), view Quandela’s announcement here, and read Quobly’s announcement here. Related QCR coverage includes our reports on Quobly’s September 2026 single-chip silicon spin qubit demonstration here, Quobly’s €140 million Series A financing here, Quandela’s VivaTech 2026 spin-photonic architecture milestones here, Alice & Bob’s €100 million Series B financing here, and France’s launch of the PROQCIMA sovereign quantum computing programme here.

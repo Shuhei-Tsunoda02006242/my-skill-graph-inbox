@@ -1,0 +1,14 @@
+---
+source: "STAT News"
+prefix: sn-
+title: "STAT+: BioNTech’s deal with founders’ new startup falls apart"
+url: "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss"
+published: 2026-12-11
+chars: 634
+truncated: false
+extraction: full
+---
+
+BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup led by the pioneering husband-wife duo Uğur Şahin and Özlem Türeci.
+The German drug developer said in March it planned to exchange some mRNA technology rights for a minority stake in Arife. At the time, BioNTech expected a deal to be signed before July.
+On Friday, BioNTech issued a two-sentence statement noting the two sides “mutually agreed” they weren’t moving forward with a deal but offered few details. The company declined to share any additional information beyond the statement.
