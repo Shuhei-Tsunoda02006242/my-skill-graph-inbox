@@ -1,0 +1,15 @@
+---
+source: "Quantum Computing Report"
+prefix: qcr-
+title: "Germany Launches €9.08 Million ($9.7 Million USD) OrQa Consortium to Accelerate Quantum Communication Technology Transfer"
+url: "https://quantumcomputingreport.com/germany-launches-e9-08-million-9-7-million-usd-orqa-consortium-to-accelerate-quantum-communication-technology-transfer/"
+published: 2026-12-19
+chars: 2705
+truncated: false
+extraction: full
+---
+
+Germany’s Federal Ministry of Research, Technology and Space (BMFTR) has funded the launch of OrQa (Dachprojekt Quantenkommunikation Deutschland), a four-year, €9.08 million ($9.7 million USD) umbrella consortium designed to accelerate the transfer of quantum communication research into operational network infrastructure. Coordinated jointly by the Fraunhofer Institute for Applied Optics and Precision Engineering (IOF) in Jena and the Physikalisch-Technische Bundesanstalt (PTB) in Braunschweig, the 13-partner initiative runs through the end of 2030 under the BMFTR’s Transfer and Network Integration of Quantum Communication funding guideline and builds directly on the completed SQuaD umbrella project (2022–2025).
+Acting as a coordinating platform and neutral moderator across academia, industry, startups, network operators, standardization bodies, and public authorities, OrQa will organize collaboration through nine topic-oriented competence circles focused on overcoming integration, certification, security assessment, and testbed access barriers. While quantum key distribution (QKD) remains a foundational element, the consortium expands Germany’s focus beyond QKD to encompass entanglement distribution, quantum computer networking, distributed quantum sensing, and hybrid security architectures combining classical post-quantum cryptography (PQC) with quantum communication primitives across fiber, free-space, and satellite links.
+Running from October 2026 through December 2030 under BMFTR funding reference 16KIS2791, the consortium brings together PTB, Fraunhofer IOF, DLR’s Institute of Communications and Navigation, Fraunhofer HHI, Fraunhofer ISI (which will deliver continuous patent, market, and funding monitoring), Fraunhofer SIT, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Friedrich Schiller University Jena, Saarland University (UDS), TU Dresden, and the Technical University of Munich (TUM), with the Max Planck Institute for the Science of Light (MPL) and TUM’s Chair of Theoretical Information Technology participating as associated partners. OrQa directly supports the quantum communication pillar of Germany’s Hightech Agenda Deutschland (HTAD), adopted by the Federal Cabinet in July 2025 to strengthen national digital sovereignty and industrial competitiveness.
+Read the BMFTR project brief here, view Fraunhofer ISI’s project profile here, and read the SQuaD launch announcement here. For QCR’s related coverage of Germany’s federal quantum initiatives, see our report on the BMFTR’s €640 million fault-tolerant quantum computing competition here and our coverage of QuiX Quantum’s Alquor 2.0 photonic processor platform involving Fraunhofer IOF here.

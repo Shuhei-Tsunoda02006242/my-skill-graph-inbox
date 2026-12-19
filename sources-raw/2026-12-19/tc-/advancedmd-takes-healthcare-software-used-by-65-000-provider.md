@@ -1,0 +1,25 @@
+---
+source: "TechCrunch"
+prefix: tc-
+title: "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’"
+url: "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+published: 2026-12-18
+chars: 3878
+truncated: false
+extraction: full
+---
+
+It is one thing for Facebook to go down and save you a couple hours of doomscrolling, but it’s quite another when your doctor says they can’t send a prescription because their systems are down and they don’t know when they’ll be back up.
+Unfortunately, that’s the case with the cloud-based healthcare software company AdvancedMD, which is currently in its second day of a technical outage affecting all its systems.
+The outage has taken offline the company’s EHR (electronic health records) software, which is used by about 65,000 practitioners across more than 14,000 medical practices in the U.S., according to figures published on its website. The company also offers services for e-prescribing, telehealth, patient portals, and scheduling — all of those are down, too.
+The outage comes at a time when cyberattacks on critical services are growing increasingly common, causing some companies to simply take their systems offline to protect their data. That was how Allstate handled its outage, which began in late November and continues to impact some of its internal services. (Allstate finally admitted this week that its systems were hit by a cyberattack, after which it took its tech infrastructure offline.)
+In recent months, hacks and outages have impacted financial institutions, various insurance giants, government websites, retirement plan providers, intelligence agencies, and more. In many cases, companies and security researchers have linked attacks to the use of AI hacking tools.
+Per AdvancedMD’s status page, the company began investigating errors that occurred when its users were running reports on Wednesday, December 16. The following day, AdvancedMD said its systems were “temporarily offline” while the team investigated a “security concern.”
+“Sign-ins are paused as a precaution to protect your account. We don’t have a restoration time yet, but we are actively working on it and will share status updates as soon as we have new information,” the message read. Later on Thursday, the company said it expected its systems to remain offline until at least midday on Friday.
+However, when Friday morning rolled around, the company updated its status page to say that it expected its systems to remain offline until at least the end of the business day on December 18.
+When reached for comment, AdvancedMD said the security of its systems and the protection of its customers’ information are top priorities. The company said it is investigating a “technical security concern” and temporarily took its platform offline as a precaution.
+“This action was taken as part of those measures to help proactively protect our customers, their patients, and the information entrusted to us,” the company said in an emailed statement. AdvancedMD added that “its teams are working diligently with external cybersecurity specialists to thoroughly investigate the concern and determine the steps needed to restore service securely and as soon as possible.”
+On Reddit, clinicians affected by this outage have been sharing information, tips, and ideas for managing their practice. Suggestions include printing out schedules, managing documentation in Google Docs, switching to temporary alternatives for billing and prescribing, and more.
+Redox, a healthcare data integration platform, has also disabled its connections to AdvancedMD as a precaution. This means some third-party integrations could be unavailable even after AdvancedMD restores its systems.
+Technical outages in electronic health systems are usually quickly noticed. However, there have been lengthier outages, at times: Ascension suffered a six-week outage in 2024, Aprima’s systems were down for nearly three weeks in 2021, and Allscripts’ systems were taken offline for about eight days in 2018, to name a few.
+Update: This article was updated Friday at 11:20 a.m. PT to include comment from AdvancedMD.
