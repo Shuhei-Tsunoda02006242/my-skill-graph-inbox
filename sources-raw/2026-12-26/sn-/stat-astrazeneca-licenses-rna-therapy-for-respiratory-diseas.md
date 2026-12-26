@@ -1,0 +1,15 @@
+---
+source: "STAT News"
+prefix: sn-
+title: "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases"
+url: "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss"
+published: 2026-12-23
+chars: 473
+truncated: false
+extraction: full
+---
+
+Want to stay on top of the science and politics driving biotech today? Sign up to get our biotech newsletter in your inbox.
+Good morning. This is our last newsletter of the year! Thank you for sticking with us throughout 2026. Happy holidays, and we’ll see you in the new year!
+AstraZeneca licenses RNA therapy for respiratory diseases
+Expanding its pipeline of respiratory drugs, AstraZeneca is licensing a preclinical RNA therapy from an Israeli biotech called SpliSense.

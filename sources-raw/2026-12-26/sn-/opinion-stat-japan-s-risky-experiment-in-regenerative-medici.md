@@ -1,0 +1,14 @@
+---
+source: "STAT News"
+prefix: sn-
+title: "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S."
+url: "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss"
+published: 2026-12-23
+chars: 807
+truncated: false
+extraction: full
+---
+
+A dozen years ago, Japan launched an interesting but very risky experiment in regenerative medicine oversight. As a result, consumers in Japan can get unproven stem cell and other related procedures there. Those marketing the “treatments” can charge, too. Some of the unproven regenerative therapies are even government-approved despite minimal data. This isn’t only risky for Japan. Its system has global reverberations, including for the FDA.
+Within its regulatory experiment, Japan has two main tracks.
+The first pathway allows for clinical use of still unproven stem cell therapies initiated by physicians. This practice of medicine pathway, which doesn’t grant actual approval but allows certain regenerative procedures, relies on clearance from committees that have been too soft on data requirements.

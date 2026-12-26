@@ -1,0 +1,25 @@
+---
+source: "Electrek"
+prefix: ek-
+title: "The world’s largest offshore wind farm just generated its first power"
+url: "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power/"
+published: 2026-12-26
+chars: 2838
+truncated: false
+extraction: full
+---
+
+Hornsea 3, which will be the world’s largest single offshore wind farm, is now sending clean electricity to the UK’s grid.
+Danish offshore wind giant Ørsted announced that the 2.9-gigawatt (GW) offshore wind farm in the North Sea has generated its first electricity. Once all 197 wind turbines are online, it’ll generate enough electricity to power more than 3.3 million UK homes.
+And to put into perspective just how big Hornsea 3 is, it’ll have more than twice the generating capacity of its neighbor, Hornsea 2, which came online in August 2022 and was named by the Guinness Book of World Records as the world’s largest offshore wind farm in the 2024 edition. Yet Hornsea 3 will have just 32 more wind turbines.
+That’s because offshore wind turbines have gotten a lot bigger.
+Hornsea 2’s 165 wind turbines each have a capacity of 8 megawatts (MW). Hornsea 3’s SG 14-236 turbines are 15 MW apiece – the largest Ørsted has ever installed at any of its European offshore wind farms.
+Made by Omterra (formerly Siemens Gamesa), the turbines will tower more than 912 feet (278 meters) above sea level, or around twice the height of the London Eye. Each blade alone is 377 feet (115 meters) long – longer than an American football field, including the end zones.
+More than 310 miles (500 km) of underwater cables will connect the turbines to two offshore converter stations. From there, the electricity will travel another 99 miles (160 km) under the sea and 33 miles (53 km) underground before reaching the UK grid.
+Ørsted developed Hornsea 3 and jointly owns it with funds managed by US investment firm Apollo.
+“This is a journey which has taken more than 10 years, so it’s a great achievement and testament to the work of a huge team, including our contract partners,” said Luke Bridgman, managing director of Hornsea 3 at Ørsted.
+The offshore wind farm’s output will increase as more turbines come online. Ørsted’s latest quarterly investor presentation (page 9) puts full commercial operation in Q4 2027 or Q1 2028.
+Once Hornsea 3 is fully operational, Ørsted says its 13 UK offshore wind farms will collectively generate 10% of the country’s electricity.
+Read more: US wind power jumped 9.4% – here’s what to expect in 2027
+If you’ve ever considered going solar, make it easy by finding a trusted, reliable solar installer near you that offers competitive pricing by checking out EnergySage. It has hundreds of pre-vetted solar installers competing for your business, ensuring you get high-quality solutions and save 20-30% compared to going it alone. Plus, it’s free to use, and you won’t get sales calls until you select an installer and share your phone number with them.
+Your personalized solar quotes are easy to compare online, and you’ll get access to unbiased Energy Advisors to help you every step of the way. Get started here.
