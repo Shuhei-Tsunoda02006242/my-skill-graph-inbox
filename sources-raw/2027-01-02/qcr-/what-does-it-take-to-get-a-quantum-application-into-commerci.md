@@ -1,0 +1,34 @@
+---
+source: "Quantum Computing Report"
+prefix: qcr-
+title: "What Does It Take to Get a Quantum Application into Commercial Production?"
+url: "https://quantumcomputingreport.com/what-does-it-take-to-get-a-quantum-application-into-commercial-production/"
+published: 2026-12-30
+chars: 4094
+truncated: false
+extraction: full
+---
+
+We hear a lot of terms related to a similar concept: Quantum Supremacy, Quantum Utility, Quantum Advantage, Beyond Classical, and so on. All of these refer to an application that runs better on a quantum computer than on a classical one. “Better” can be defined in several ways; the application might run faster, produce more accurate results, cost less, solve a problem that is classically intractable, or simply be easier to use.
+Whatever label you prefer, most examples we hear about today are demonstrations, proofs of concept, or crafted problems with little real-world utility. While these are interesting, what the industry truly wants to see are production applications in regular commercial use; integrated into an organization’s IT and operational workflows that run routinely. After all, investors and governments are pouring billions into quantum computing, and they want to see a return on those investments.
+Until recently, we had only heard of a few industrial applications running on D-Wave’s quantum annealing machines, and none on gate-based systems. The prevailing assumption has been that early fault-tolerant machines would be required before any gate-based quantum application could reach production.
+A First in Gate-Based Production
+Recently, the United States Air Force 448th Supply Chain Management Wing at Tinker Air Force Base announced that it is using a quantum computing solution called “Q-AIM” to improve inventory part allocations and guide buy/repair decisions.
+The Q-AIM quantum software program takes inputs such as lead time, repair turnaround time, and many other supply chain and sourcing factors, and outputs critical recommendations on:
+- How many parts are needed
+- Whether they should be sourced new or repaired
+- When they are needed, down to the day
+- Where the parts should be stocked
+To our knowledge, this is the first production quantum application running on a gate-based machine.
+The Five-Year Journey to Production
+To find out what it takes to move a quantum application from an initial concept to regular production, we spoke with Ethan Krimins, CEO of Quantum Research Sciences.
+The program began in 2021 with a U.S. government Small Business Technology Transfer (STTR) grant. It progressed through three phases over five years before reaching production:
+- Phase 1 (12 months): Defining what the program needed to accomplish.
+- Phase 2 (18 months): Programming a prototype solution.
+- Phase 3 (24 months): Testing and operationalizing the code. Developing a cybersecure process took nearly a year. Phase 3 included roughly six full-scale test runs before the system was cleared for production.
+The Air Force began using Q-AIM in 2025 to guide procurement decisions covering millions of dollars in inventory, delivering spare-parts forecasts that are significantly more accurate than the previous classical solution.
+Looking Ahead
+The application currently runs on either IBM’s Heron or Nighthawk processors, though the code itself can be compiled to run on any gate-based quantum system. A patent application has been filed for the underlying algorithm; until it is approved, the technical details of the exact algorithm remain confidential.
+As with many software programs, putting an initial version into production has sparked new ideas for enhancements and additional features, keeping Quantum Research Sciences busy. Furthermore, because the application was developed under a dual-use STTR grant, Quantum Research Sciences can also offer Q-AIM to public commercial customers as well as the U.S. Federal Government.
+To summarize the effort, Ethan Krimins shared:
+“Building breakthrough quantum technology takes serious vision and persistence; it’s taken us five years of dedicated focus to get here. The good news for forward-thinking companies is that you don’t have to start from scratch. For those who face similar inventory logistics type problems, leveraging Q-AIM can allow you to bypass years of heavy investment and complex development, tapping directly into a proven foundation to start realizing the benefits of quantum today.”
